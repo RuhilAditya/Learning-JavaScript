@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tip-Calc</title>
+</head>
+<body>
+  <input id="bill" type="number" placeholder="Enter bill amount">
+  <input id="tip" type="number" placeholder="Enter tip amount">
+  <button onclick="calc()">Calculate</button>
+  <h3  id="result"></h3>
+
+  <script>
+    function calc() {
+      var bill = document.getElementById("bill").value;
+      var tip = document.getElementById("tip").value;
+      var total = parseFloat(bill)+parseFloat(tip);
+
+      document.getElementById("result").innerHTML = "Total amount : "+total;
+    }  
+    </script>
+</body>
+</html>
